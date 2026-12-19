@@ -8,3 +8,4 @@ This is the repository of the activity III.
 - Added footer and header.
 - Added images for content section.
 - Added content and menu.
+- Personalized the footer, location and added a Christmas greeting.
